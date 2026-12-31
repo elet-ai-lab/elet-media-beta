@@ -1,8 +1,12 @@
 # Elet Media · YouTube TV pilot
 
-ID7 test build 0.4.104 for invited testers. The regular release remains on the [main page](https://github.com/elet-ai-lab/elet-media). This repository is public. Do not post personal details, account links, QR codes or network profiles here.
+ID7 builds for invited testers. See the [latest beta](https://github.com/elet-ai-lab/elet-media-beta/releases/latest) for changes. The regular release remains on the [main page](https://github.com/elet-ai-lab/elet-media). This repository is public. Do not post personal details, account links, QR codes or network profiles here.
 
-## Connect MGU Store
+## Update an existing beta
+
+While parked in P, refresh the existing beta source in MGU Store. Open **Elet Media → Update**. Keep the app installed and use the same source. If no update appears, check the installed version and wait for the catalog to refresh.
+
+## Connect MGU Store for the first time
 
 The beta requires MGU Store with mgu-deploy 0.8.34 or later and mgu-updater 0.8.65 or later. These two Store tools are separate from the 10 catalog components. Update Store first if either is missing or outdated.
 
@@ -13,7 +17,7 @@ The beta requires MGU Store with mgu-deploy 0.8.34 or later and mgu-updater 0.8.
 
 ## Before testing
 
-Use only while parked in P. If a normal vehicle function is affected, stop testing. Select the profile yourself on first use. Saving the profile choice is optional. This build adds the Elet Media YouTube audio service 0.1.2 for the TV player. It runs locally and starts automatically. Removing a Store source does not uninstall the service. Store can undo an update when it has kept the earlier version. Removing the source cannot revert an installed copy.
+Use only while parked in P. If a normal vehicle function is affected, stop testing. Select the profile yourself on first use. Saving the profile choice is optional. The beta uses the Elet Media YouTube audio service 0.1.2 for the TV player. It runs locally and starts automatically. Removing a Store source does not uninstall the service. Store can undo an update when it has kept the earlier version. Removing the source cannot revert an installed copy.
 
 Automatic tester reports are off by default. Allowing them sends only new warning and error codes, counts, source category and app version until exit. The service receives the network address. Accepted summaries are kept up to 30 days. Turning reports off cancels pending delivery. Participation is optional.
 
